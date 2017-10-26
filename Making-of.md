@@ -16,6 +16,8 @@
 
 `$ git push`
 
+* Visito https://gist.github.com/irocho/ e doulle a ** New Gist**
+* Arrastro o icono ou **Add File**
 * En wordpress ocupando unha liña pego a url do gist; algo tipo:
 https://gist.github.com/irocho/f7e189831b48c40a7ecace10090942d5
 
