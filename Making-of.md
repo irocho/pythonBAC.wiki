@@ -2,7 +2,7 @@
 * Abro esa carpeta no terminal onde deben estar os _.ipynb_ anteriores
 `$ cd gistitos`
 
-* Fabrico un notebook en 
+* Fabrico un notebook dende Chrome tecleando no terminal 
 `$ jupyter notebook &`
 
 * subo como gist a [GitHub](https://gist.github.com/irocho) chamándolle o que sexa _.ipynb_
