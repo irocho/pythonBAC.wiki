@@ -1,1 +1,1 @@
-Welcome to the pythonBAC wiki!
+Idea xeral
