@@ -5,10 +5,8 @@
 * Fabrico un notebook en 
 `$ jupyter notebook &`
 
-#### Respectar a denominación dos .ipynb
-
 * subo como gist a [GitHub](https://gist.github.com/irocho) chamándolle o que sexa _.ipynb_
-* Fago git se tal:
+* Fago _git_ se tal:
 
 `$ git add -u`
 
