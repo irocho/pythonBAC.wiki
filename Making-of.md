@@ -9,8 +9,11 @@
 
 * subo como gist a [GitHub](https://gist.github.com/irocho) chamándolle o que sexa _.ipynb_
 * Fago git se tal:
-`$ git add -u    _`
+
+`$ git add -u`
+
 `$ git commit -m 'Outra vez’ `
+
 `$ git push`
 
 * En wordpress ocupando unha liña pego a url do gist; algo tipo:
