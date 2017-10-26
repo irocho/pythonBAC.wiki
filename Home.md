@@ -1,1 +1,1 @@
-Idea xeral
+Xeito de incrustar un notebook de Python feito en Jupyter nun post de wordpress
