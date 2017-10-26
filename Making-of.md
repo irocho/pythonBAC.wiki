@@ -1,5 +1,5 @@
 * Busco a carpeta chamada **pythonBAC** que coido está no pen AZULITO
-* Abro esa carpeta no terminal onde beben estar os .ipynb anteriores
+* Abro esa carpeta no terminal onde deben estar os .ipynb anteriores
 `$ cd gistitos`
 
 * Fabrico un notebook en 
