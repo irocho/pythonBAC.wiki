@@ -1,5 +1,6 @@
 * Busco a carpeta chamada **pythonBAC** que coido está no pen AZULITO
 * Abro esa carpeta no terminal onde deben estar os _.ipynb_ anteriores
+
 `$ cd gistitos`
 
 * Fabrico un notebook dende Chrome tecleando no terminal
