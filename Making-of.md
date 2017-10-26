@@ -6,7 +6,7 @@
 * Fabrico un notebook dende Chrome tecleando no terminal
  
 `$ jupyter notebook &`
-
+* Deixo sen executar as casiñas do notebook: _Cell/All Output/Clear_
 * subo como gist a [GitHub](https://gist.github.com/irocho) chamándolle o que sexa _.ipynb_
 * Fago _git_ se tal:
 
