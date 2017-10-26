@@ -10,7 +10,7 @@
 * subo como gist a [GitHub](https://gist.github.com/irocho) chamándolle o que sexa.ipynb
 * Fago git se tal
 
-* En wordpress ocupando unha liña pego a url do gist:
+* En wordpress ocupando unha liña pego a url do gist; algo tipo:
 https://gist.github.com/irocho/f7e189831b48c40a7ecace10090942d5
 
 ## Debería verse monísimo
